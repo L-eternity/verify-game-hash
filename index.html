@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>验证爆点游戏hash</title>
+		<script src="js/verify.js"></script>
+	</head>
+	<body>
+	    <!-- 输入部分 -->
+	    <div>
+			<table>Game's hash</table>
+	        <input id="hash" type="text" style="width: 1000px;" placeholder="Game's hash(SHA256)"><br />
+			<table>Salt</table>
+			<input id="salt" type="text" style="width: 1000px;" placeholder="Salt"><br />
+	        <button onclick="sendGet()">Verify</button>
+	    </div>
+
+	    <!-- 结果展示 -->
+	    <h3>计算结果：</h3>
+	    <p id="result"></p>
+	</body>
+</html>
